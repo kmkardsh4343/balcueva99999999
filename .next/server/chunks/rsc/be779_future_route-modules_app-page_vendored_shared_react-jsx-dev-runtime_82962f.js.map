@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["/turbopack/[project]/node_modules/next/dist/server/future/route-modules/app-page/vendored/shared/react-jsx-dev-runtime.js"],"sourcesContent":["\"use strict\";\nmodule.exports = require(\"../../module.compiled\").vendored[\"react-shared\"].ReactJsxDevRuntime;\n\n//# sourceMappingURL=react-jsx-dev-runtime.js.map"],"names":[],"mappings":"AAAA;AACA,OAAO,OAAO,GAAG,oIAAiC,QAAQ,CAAC,eAAe,CAAC,kBAAkB,EAE7F,iDAAiD"}},
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

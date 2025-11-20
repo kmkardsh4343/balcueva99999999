@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["/turbopack/[project]/src/app/hobbies/page.tsx"],"sourcesContent":["export default function Hobbies() {\r\n  return (\r\n    <div className=\"flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black\">\r\n      <main className=\"flex flex-col items-center gap-6 text-center py-32 px-16 bg-white dark:bg-black max-w-3xl w-full\">\r\n        <h1 className=\"text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50\">\r\n          Hobbies\r\n        </h1>\r\n        <p className=\"max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400\">\r\n          One of my favorite hobbies is playing basketball. I enjoy the thrill of the game, the teamwork, and the physical challenge it provides. Whether shooting hoops at the park or playing in a pickup game, it's a great way to stay active and have fun.\r\n        </p>\r\n      </main>\r\n    </div>\r\n  );\r\n}\r\n"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACtB,qBACE,kOAAC;QAAI,WAAU;kBACb,cAAA,kOAAC;YAAK,WAAU;;8BACd,kOAAC;oBAAG,WAAU;8BAAgF;;;;;;8BAG9F,kOAAC;oBAAE,WAAU;8BAA8D;;;;;;;;;;;;;;;;;AAMnF"}},
+    {"offset": {"line": 44, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

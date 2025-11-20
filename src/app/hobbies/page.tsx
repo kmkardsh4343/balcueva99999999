@@ -6,7 +6,7 @@ export default function Hobbies() {
           Hobbies
         </h1>
         <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-          This is the hobbies page. Add your hobbies content here.
+          One of my favorite hobbies is playing basketball. I enjoy the thrill of the game, the teamwork, and the physical challenge it provides. Whether shooting hoops at the park or playing in a pickup game, it's a great way to stay active and have fun.
         </p>
       </main>
     </div>
