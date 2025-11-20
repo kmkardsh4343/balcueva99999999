@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["/turbopack/[project]/node_modules/next/dist/server/future/route-modules/app-page/vendored/contexts/router-context.js"],"sourcesContent":["\"use strict\";\nmodule.exports = require(\"../../module.compiled\").vendored[\"contexts\"].RouterContext;\n\n//# sourceMappingURL=router-context.js.map"],"names":[],"mappings":"AAAA;AACA,OAAO,OAAO,GAAG,oIAAiC,QAAQ,CAAC,WAAW,CAAC,aAAa,EAEpF,0CAA0C"}},
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

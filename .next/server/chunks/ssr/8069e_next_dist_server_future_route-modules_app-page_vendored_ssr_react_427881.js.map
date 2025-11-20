@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["/turbopack/[project]/node_modules/next/dist/server/future/route-modules/app-page/vendored/ssr/react.js"],"sourcesContent":["\"use strict\";\nmodule.exports = require(\"../../module.compiled\").vendored[\"react-ssr\"].React;\n\n//# sourceMappingURL=react.js.map"],"names":[],"mappings":"AAAA;AACA,OAAO,OAAO,GAAG,oIAAiC,QAAQ,CAAC,YAAY,CAAC,KAAK,EAE7E,iCAAiC"}},
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

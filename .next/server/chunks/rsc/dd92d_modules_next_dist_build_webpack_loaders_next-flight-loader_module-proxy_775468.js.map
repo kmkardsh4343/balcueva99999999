@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["/turbopack/[project]/node_modules/next/dist/build/webpack/loaders/next-flight-loader/module-proxy.js"],"sourcesContent":["/* eslint-disable import/no-extraneous-dependencies */ \"use strict\";\nObject.defineProperty(exports, \"__esModule\", {\n    value: true\n});\nObject.defineProperty(exports, \"createProxy\", {\n    enumerable: true,\n    get: function() {\n        return createProxy;\n    }\n});\nconst _serveredge = require(\"react-server-dom-webpack/server.edge\");\nconst createProxy = _serveredge.createClientModuleProxy;\n\n//# sourceMappingURL=module-proxy.js.map"],"names":[],"mappings":"AAAA,oDAAoD,GAAG;AACvD,OAAO,cAAc,CAAC,SAAS,cAAc;IACzC,OAAO;AACX;AACA,OAAO,cAAc,CAAC,SAAS,eAAe;IAC1C,YAAY;IACZ,KAAK;QACD,OAAO;IACX;AACJ;AACA,MAAM,cAAc;AACpB,MAAM,cAAc,YAAY,uBAAuB,EAEvD,wCAAwC"}},
+    {"offset": {"line": 16, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

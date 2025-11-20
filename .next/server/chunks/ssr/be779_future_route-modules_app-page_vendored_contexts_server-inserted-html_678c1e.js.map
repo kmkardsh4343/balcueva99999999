@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["/turbopack/[project]/node_modules/next/dist/server/future/route-modules/app-page/vendored/contexts/server-inserted-html.js"],"sourcesContent":["\"use strict\";\nmodule.exports = require(\"../../module.compiled\").vendored[\"contexts\"].ServerInsertedHtml;\n\n//# sourceMappingURL=server-inserted-html.js.map"],"names":[],"mappings":"AAAA;AACA,OAAO,OAAO,GAAG,oIAAiC,QAAQ,CAAC,WAAW,CAAC,kBAAkB,EAEzF,gDAAgD"}},
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}
